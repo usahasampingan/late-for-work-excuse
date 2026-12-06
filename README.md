@@ -15,9 +15,9 @@ in one line of 1–120 characters, to `/output/entry.txt`.
 hard-coded late-for-work excuse against the bounty gate — UTF-8, 1–120
 characters, exactly one sentence — and writes it to `/output/entry.txt`.
 
-The excuse (v2 — replaces the v1 cat excuse, which ranked 83 of 2,442 in Round 1):
+The excuse (v1 restored — the cat excuse ranked 83 of 2,442 in Round 1; v2 GPS ranked 1214 of 3,082 in Round 2, so v1 is resubmitted for the final):
 
-> Sorry I'm late, my GPS got into an argument with my car and they both refused to move until I apologized.
+> Sorry I'm late, my cat emailed my resignation to my boss, so I spent the morning unsending it.
 
 ## Run
 

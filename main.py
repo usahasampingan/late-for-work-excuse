@@ -18,8 +18,8 @@ import os
 import sys
 
 EXCUSE = (
-    "Sorry I'm late, my GPS got into an argument with my car "
-    "and they both refused to move until I apologized."
+    "Sorry I'm late, my cat emailed my resignation to my boss, "
+    "so I spent the morning unsending it."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
